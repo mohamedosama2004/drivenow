@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveNow - Find Your Dream Car</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">🚗 DriveNow</div>
+      
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#featured">Cars</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" onclick="toggleTheme()">
+            <span id="theme-icon">☀️</span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Find Your Dream Car Today</h1>
+            <p class="hero-subtitle">Discover premium vehicles, competitive prices, and seamless buying experience all
+                in one place</p>
+            <button class="cta-button" onclick="scrollToSection('featured')">Browse Collection</button>
+        </div>
+    </section>
+
+    <!-- Featured Cars -->
+    <section id="featured" class="featured">
+        <h2 class="section-title">Featured Vehicles</h2>
+        <div class="cars-grid">
+            <div class="car-card">
+                <div class="car-image">
+                    <img src="imgs/Tesla Model S Plaid Promises Over 520 Miles of Range to One-Up The Lucid Air By Three Miles.jpeg"
+                        alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Tesla Model S</h3>
+                    <p class="car-details">Electric • AWD • 2024</p>
+                    <div class="car-price">$89,990</div>
+                </div>
+            </div>
+            <div class="car-card">
+                <div class="car-image"><img src="imgs/BMW.jpeg" alt=""></div>
+                <div class="car-info">
+                    <h3 class="car-name">BMW X5</h3>
+                    <p class="car-details">Hybrid • AWD • 2024</p>
+                    <div class="car-price">$67,500</div>
+                </div>
+            </div>
+            <div class="car-card">
+                <div class="car-image"><img src="imgs/Mercedes-Benz AMG C-Class Coupe.jpeg" alt=""></div>
+                <div class="car-info">
+                    <h3 class="car-name">Mercedes-Benz C-Class</h3>
+                    <p class="car-details">Gasoline • RWD • 2024</p>
+                    <div class="car-price">$45,750</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Best car buying experience I've ever had. The process was smooth,
+                    transparent, and the team was incredibly helpful throughout."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👨</div>
+                    <div class="author-info">
+                        <h4>Michael Chen</h4>
+                        <p>Tesla Model 3 Owner</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"I found my dream car at an amazing price. The financing options were
+                    flexible and the delivery was right on time. Highly recommend!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👩</div>
+                    <div class="author-info">
+                        <h4>Sarah Johnson</h4>
+                        <p>BMW X3 Owner</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Outstanding service from start to finish. They made everything easy and
+                    stress-free. I'll definitely be coming back for my next vehicle."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👨</div>
+                    <div class="author-info">
+                        <h4>David Martinez</h4>
+                        <p>Audi A6 Owner</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About DriveNow</h2>
+                <p>We're revolutionizing the car buying experience by combining cutting-edge technology with exceptional
+                    customer service. Founded in 2020, DriveNow has helped thousands of customers find their perfect
+                    vehicle.</p>
+                <p>Our mission is to make car ownership accessible, transparent, and enjoyable for everyone. With our
+                    extensive inventory, competitive pricing, and seamless online platform, we're changing the way
+                    people buy cars.</p>
+                <p>Join the DriveNow family and experience the future of car shopping today.</p>
+            </div>
+            <div class="about-image"><img
+                    src="imgs/Here at Motor Match Chester, we’ve been awarded Car Gurus Top Rated Dealer and Top Value Dealer awards for 2024! 🤩 With a wide variety of brands and models available, award-winning customer servi.jpeg"
+                    alt=""></div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section id="pricing" class="pricing">
+        <h2 class="section-title">Membership Plans</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3 class="plan-name">Basic</h3>
+                <div class="plan-price">$29</div>
+                <p class="plan-period">per month</p>
+                <ul class="plan-features">
+                    <li>Access to all listings</li>
+                    <li>Basic search filters</li>
+                    <li>Email support</li>
+                    <li>Save up to 10 favorites</li>
+                </ul>
+                <button class="plan-button" onclick="selectPlan('Basic')">Choose Plan</button>
+            </div>
+            <div class="pricing-card featured">
+                <h3 class="plan-name">Premium</h3>
+                <div class="plan-price">$79</div>
+                <p class="plan-period">per month</p>
+                <ul class="plan-features">
+                    <li>Everything in Basic</li>
+                    <li>Advanced search & alerts</li>
+                    <li>Priority support 24/7</li>
+                    <li>Unlimited favorites</li>
+                    <li>Exclusive deals access</li>
+                </ul>
+                <button class="plan-button" onclick="selectPlan('Premium')">Choose Plan</button>
+            </div>
+            <div class="pricing-card">
+                <h3 class="plan-name">Enterprise</h3>
+                <div class="plan-price">$199</div>
+                <p class="plan-period">per month</p>
+                <ul class="plan-features">
+                    <li>Everything in Premium</li>
+                    <li>Dedicated account manager</li>
+                    <li>Fleet management tools</li>
+                    <li>Custom financing options</li>
+                    <li>Bulk purchase discounts</li>
+                </ul>
+                <button class="plan-button" onclick="selectPlan('Enterprise')">Choose Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>DriveNow</h3>
+                <p style="color: #888; line-height: 1.6;">Your trusted partner in finding the perfect vehicle. Quality
+                    cars, exceptional service.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#featured">Browse Cars</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">Financing</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li style="color: #888;"><i class="fa-solid fa-envelope"></i> info@drivenow.com</li>
+                    <li style="color: #888;"><i class="fa-solid fa-phone"></i> 1-800-DRIVE-NOW</li>
+                    <li style="color: #888;"><i class="fa-solid fa-location-dot"></i> 123 Auto Street, CA 90210</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 DriveNow. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js">
+
+    </script>
+</body>
+
+</html>
